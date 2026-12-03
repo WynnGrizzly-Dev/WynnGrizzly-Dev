@@ -97,7 +97,7 @@ My ambition is to combine technical knowledge, engineering principles and entrep
 ### Additional Tools and Practices
 
 - Roblox Studio
-- Hyper-V Virtualisation for usinf Linux OS
+- Hyper-V Virtualisation for using Linux OS
 - Virtual Machines
 - PyCharm & VS Code
 - Command-Line Environments
@@ -105,7 +105,7 @@ My ambition is to combine technical knowledge, engineering principles and entrep
 - Technical Documentation
 - AI-Assisted Software Development
 - Engineering Design Tools
-- AutoCAD, Revits, MATLAB
+- AutoCAD, Revit, MATLAB
 
 My experience with these technologies ranges from academic study and independent experimentation to practical project development and collaborative implementation.
 
@@ -115,7 +115,7 @@ My experience with these technologies ranges from academic study and independent
 
 ### Wynn Orbit
 
-An independent technology initiative focused on exploring artificial intelligence, software engineering, intelligent automation and digital product innovation.
+An independent technology initiative focused on exploring artificial intelligence, software engineering, intelligent automation, and digital product innovation.
 
 My development interests include software architecture, system integration, AI agent coordination, product development and practical applications of emerging technologies.
 
@@ -135,15 +135,15 @@ A Python-based conversational application developed to explore programming funda
 
 ### LazyGrizzlyStudio
 
-An independent collaborative game development initiative focused on interactive digital experiences, gameplay systems, software development and digital entertainment.
+An independent collaborative game development initiative focused on interactive digital experiences, gameplay systems, software development, and digital entertainment.
 
 ## 🏆 Competitive Programming & Hackathons
 
-- UK & Ireland Programming Contest (UKIEPC / ICPC) participant at a team of University of Leeds, (2025)
+- UK & Ireland Programming Contest (UKIEPC / ICPC) participant on a team from the University of Leeds (2025)
 - Hackathon, Beckett Hacks (2026)
 - Collaborative software development and innovation projects
 
-Through these experiences, I continue to develop my abilities in computational thinking, algorithmic problem-solving, teamwork, rapid prototyping and technical communication.
+Through these experiences, I continue to develop my abilities in computational thinking, algorithmic problem-solving, teamwork, rapid prototyping, and technical communication.
 
 I particularly enjoy environments where individuals challenge one another intellectually, exchange knowledge and collaborate to solve complex problems.
 
@@ -155,13 +155,13 @@ I particularly enjoy environments where individuals challenge one another intell
 
 **BSc (Hons) Computer Science**
 
-Developing academic knowledge in programming, computational thinking, algorithms, computer systems, software development and emerging technologies.
+Developing academic knowledge in programming, computational thinking, algorithms, computer systems, software development, and emerging technologies.
 
 ### University of Leeds
 
 **Previous Studies in Civil and Environmental Engineering**
 
-My engineering background provided experience in applied mathematics, physics, engineering design, collaborative technical projects and analytical problem-solving.
+My engineering background provided experience in applied mathematics, physics, engineering design, collaborative technical projects, and analytical problem-solving.
 
 ### Leeds Sixth Form College
 
@@ -199,7 +199,7 @@ I believe continuous learning is essential in an industry where technologies, en
 
 ### Leeds Beckett University
 
-- Computing & Engineering society, Community Leader
+- Computing & Engineering Society, Community Leader
 - Computer Science, Course Representative Level 4
 
 ### University of Leeds
@@ -208,9 +208,9 @@ I believe continuous learning is essential in an industry where technologies, en
 - Former Secretary Committee Member of Leeds Civil Engineering Society at University Of Leeds
 - Student event volunteering
 
-My university leadership experience involves student representation, academic communication, community development, collaborative problem-solving and supporting positive learning environments.
+My university leadership experience involves student representation, academic communication, community development, collaborative problem-solving, and supporting positive learning environments.
 
-I believe that effective leadership is not simply about individual achievement, but also about encouraging collaboration, sharing knowledge and creating opportunities for others to develop their potential.
+I believe that effective leadership is not simply about individual achievement, but also about encouraging collaboration, sharing knowledge, and creating opportunities for others to develop their potential.
 
 ---
 
@@ -230,7 +230,7 @@ My wider interests include:
 - Business Operations
 - Product Strategy
 
-I aim to develop a multidisciplinary understanding of technology and business, enabling me to approach innovation from technical, commercial and organisational perspectives.
+I aim to develop a multidisciplinary understanding of technology and business, enabling me to approach innovation from technical, commercial, and organisational perspectives.
 
 ---
 
@@ -240,9 +240,9 @@ My long-term ambition is to build innovative technology organisations that devel
 
 I am particularly interested in the relationship between education, entrepreneurship, technological innovation and human development.
 
-I believe that strong learning environments, intellectual curiosity, collaboration and access to opportunities can transform individual potential into meaningful achievement.
+I believe that strong learning environments, intellectual curiosity, collaboration, and access to opportunities can transform individual potential into meaningful achievement.
 
-My goal is not simply to develop successful technology products, but also to contribute towards environments where people can learn, innovate and grow together.
+My goal is not simply to develop successful technology products, but also to contribute to environments where people can learn, innovate and grow together.
 
 ---
 
