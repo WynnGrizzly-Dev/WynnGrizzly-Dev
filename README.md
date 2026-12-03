@@ -1,4 +1,4 @@
-<h1 align="center">Hi Visitor, I'm Wynn Pockley 👨‍💻 </h1>
+<h1 align="center">Hi Visitor, I'm Wynn Pockley  </h1>
 
 <h3 align="center">
 Computer Science | Artificial Intelligence | Software Engineering | Game Development
