@@ -173,7 +173,7 @@ My multidisciplinary educational background allows me to approach technical chal
 
 ---
 
-## 📜 Professional Development
+## Professional Development
 
 I actively pursue additional learning opportunities beyond my university curriculum to strengthen my technical knowledge and broaden my understanding of emerging technologies.
 
@@ -214,7 +214,7 @@ I believe that effective leadership is not simply about individual achievement, 
 
 ---
 
-## 📈 Entrepreneurship & Business Interests
+## Entrepreneurship & Business Interests
 
 Beyond technology, I am interested in understanding how innovative ideas can be transformed into sustainable products and organisations.
 
@@ -234,7 +234,7 @@ I aim to develop a multidisciplinary understanding of technology and business, e
 
 ---
 
-## 🌍 Long-Term Vision
+## Long-Term Vision
 
 My long-term ambition is to build innovative technology organisations that develop meaningful products, contribute to technological advancement and create opportunities for future generations.
 
@@ -246,7 +246,7 @@ My goal is not simply to develop successful technology products, but also to con
 
 ---
 
-## 🤝 Professional Interests
+## Professional Interests
 
 - Technology Internships
 - Software Engineering
