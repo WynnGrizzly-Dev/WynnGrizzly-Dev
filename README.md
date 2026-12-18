@@ -199,7 +199,7 @@ I believe continuous learning is essential in an industry where technologies, en
 
 ### Leeds Beckett University
 
-- Computing & Engineering Society, Community Leader
+- Computing & Engineering Community, Community Leader
 - Computer Science, Course Representative Level 4
 
 ### University of Leeds
