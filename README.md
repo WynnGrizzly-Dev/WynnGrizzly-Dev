@@ -111,7 +111,7 @@ My experience with these technologies ranges from academic study and independent
 
 ---
 
-## 🚀 Selected Projects & Development Initiatives
+## Selected Projects & Development Initiatives
 
 ### Wynn Orbit
 
